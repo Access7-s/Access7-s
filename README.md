@@ -38,10 +38,10 @@ Technical Product Manager and Product Owner with a software-development foundati
 
 ## Work
 
-**[Aurora Studios](https://aurorastudios.dev)** — Co-Founder
+**[Aurora Studios](https://aurorastudios.dev)** — Co-Founder<br/>
 A product studio in Kathmandu shipping web and AI products. I own product direction and delivery.
 
-**[shubhamneupane07.com.np](https://shubhamneupane07.com.np)** — Portfolio
+**[shubhamneupane07.com.np](https://shubhamneupane07.com.np)** — Portfolio<br/>
 Full case studies, experience and contact. Built with React, TypeScript, Tailwind v4 and Framer Motion.
 
 <picture>
